@@ -1,0 +1,1 @@
+## Programma in C che permette di elminare la posizione di un array
